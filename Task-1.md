@@ -1,6 +1,6 @@
 # Welcome to the nodeApp wiki!
 
-## [Practical Task 1](url)
+## [Practical Task 1](https://github.com/jorgehdezj/nodeApp/tree/task1/)
 
  Once Node.js is installed, we'll create a simple script that will get a random number.
 
